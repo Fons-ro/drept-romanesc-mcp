@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ro.fons/mcp",
+  "title": "Fons: drept românesc",
+  "description": "Romanian law: point-in-time legislation, case law (ICCJ, CCR, ECHR, CJEU), citation checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fons.ro",
+  "repository": {
+    "url": "https://github.com/Fons-ro/drept-romanesc-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://fons.ro/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fons.ro/mcp"
+    }
+  ]
+}
