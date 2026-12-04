@@ -29,9 +29,13 @@ claude.ai sau aplicația Claude Desktop:
 
 ## ChatGPT
 
-1. Setări → secțiunea de **aplicații** sau **conectori**.
-2. Adaugă un conector nou cu adresa `https://mcp.fons.ro/mcp`.
+Fons este publicat în directorul de pluginuri ChatGPT: **[Fons în ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0f3a307a18819182968983138d6e56)**.
+
+1. Deschide [pagina Fons din ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0f3a307a18819182968983138d6e56) sau caută „Fons” printre pluginuri.
+2. Apasă butonul de adăugare a pluginului.
 3. La prima folosire, ChatGPT deschide pagina Fons: intri în cont și apeși „Permite”.
+
+Varianta manuală: Setări → **aplicații** sau **conectori** → conector nou cu adresa `https://mcp.fons.ro/mcp`.
 
 Disponibilitatea conectorilor custom depinde de contul și abonamentul ChatGPT.
 

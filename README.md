@@ -31,9 +31,10 @@ Un asistent AI singur inventează articole, citează forme abrogate și nu știe
 - **Jurisprudență**: ÎCCJ (RIL, HP, secții), CCR, curți de apel, CEDO (inclusiv executarea hotărârilor împotriva României) și CJUE.
 - **Verificarea citărilor**: lipești o cerere sau o întâmpinare, iar Fons spune pentru fiecare citare dacă articolul există la dată, dacă a fost modificat sau abrogat și ce decizii CCR sau ÎCCJ îl privesc.
 - **Calculatoare**: dobânda legală, taxa judiciară de timbru, termenul procedural, cursul BNR, actualizarea cu inflația.
+- **Skill-uri de redactare**: 64 de metode de lucru: cereri și întâmpinări, contracte pentru firme (închiriere, prestări servicii, împrumut, NDA, cesiune de părți sociale) și acte notariale (succesiune, partaj, procură, vânzare de imobil), toate pe textul legii în vigoare.
 - **Date publice**: dosarul de pe portalul instanțelor, firma după CUI (ANAF), achiziții SEAP, Monitorul Oficial, proiecte de lege.
 
-Fons este un instrument de documentare pentru avocați, juriști și consilieri juridici. Nu oferă consultanță juridică.
+Fons este un instrument de documentare pentru avocați, notari, juriști, consilieri juridici și pentru firmele care își redactează contractele cu AI. Nu oferă consultanță juridică.
 
 ## Conectare în 1 minut
 
@@ -43,7 +44,7 @@ Fons este un instrument de documentare pentru avocați, juriști și consilieri 
 | Aplicație | Cum |
 |---|---|
 | **Claude** (claude.ai, Desktop) | Setări → Conectori → Adaugă conector custom → `https://mcp.fons.ro/mcp` |
-| **ChatGPT** | Setări → Aplicații / Conectori → conector nou → `https://mcp.fons.ro/mcp` |
+| **ChatGPT** | **Plugin publicat:** [Fons în ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0f3a307a18819182968983138d6e56) → adaugă pluginul (sau manual: Setări → Aplicații / Conectori → `https://mcp.fons.ro/mcp`) |
 | **Claude Code** | `claude mcp add --transport http fons https://mcp.fons.ro/mcp` |
 | **Gemini CLI** | `gemini mcp add --transport http fons https://mcp.fons.ro/mcp` |
 | **VS Code** (Copilot) | Paleta de comenzi → `MCP: Add Server` → HTTP → `https://mcp.fons.ro/mcp` |
@@ -120,7 +121,7 @@ Ai găsit o problemă sau vrei o sursă nouă? Deschide un [issue](../../issues)
 - **Calculators**: statutory interest, court fees, procedural deadlines, BNR exchange rates, inflation adjustment.
 - **Public records**: court case files, company data by tax ID, public procurement, Official Gazette, draft laws.
 
-Plans: Start (free, 30 calls/month), Practică (€20/month, 300 calls), Profesional (€100/month, 2,000 calls), Cabinet (€200/month, 5,000 calls). Prices are final. Accounts and logs are kept in the EU. Not legal advice.
+Also available as a [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6b0f3a307a18819182968983138d6e56). Plans: Start (free, 30 calls/month), Practică (€20/month, 300 calls), Profesional (€100/month, 2,000 calls), Cabinet (€200/month, 5,000 calls). Prices are final. Accounts and logs are kept in the EU. Not legal advice.
 
 ---
 
